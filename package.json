@@ -43,7 +43,7 @@
     "@vect/matrix-init": "^0.8.0",
     "@vect/matrix-mapper": "^0.8.0",
     "@vect/vector-zipper": "^0.8.0",
-    "axios": "^1.7.7",
+    "axios": "^1.12.0",
     "naivecsv": "^0.2.2",
     "ora": "^8.1.1",
     "rollup": "^4.25.0",
