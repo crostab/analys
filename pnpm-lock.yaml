@@ -13,7 +13,7 @@ importers:
         version: 0.4.0
       '@analys/convert':
         specifier: workspace:^
-        version: 0.6.14
+        version: link:packages/core/convert
       '@aryth/math':
         specifier: ^0.7.3
         version: 0.7.3
@@ -46,7 +46,7 @@ importers:
         version: 0.12.0
       '@rollup/plugin-json':
         specifier: ^6.1.0
-        version: 6.1.0(rollup@4.25.0)
+        version: 6.1.0(rollup@4.59.0)
       '@spare/deco':
         specifier: ^0.16.1
         version: 0.16.1
@@ -96,8 +96,8 @@ importers:
         specifier: ^8.1.1
         version: 8.1.1
       rollup:
-        specifier: ^4.25.0
-        version: 4.25.0
+        specifier: ^4.59.0
+        version: 4.59.0
       rollup-plugin-fileinfo:
         specifier: ^0.3.1
         version: 0.3.8
@@ -497,7 +497,7 @@ importers:
         version: 0.6.8
       '@analys/tablespec':
         specifier: workspace:^
-        version: 0.6.14
+        version: link:../../infrastructure/tablespec
 
   packages/infrastructure/formula:
     dependencies:
@@ -629,7 +629,7 @@ importers:
         version: link:../../core/crostab
       '@analys/table':
         specifier: workspace:^
-        version: 0.6.14
+        version: link:../../core/table
     devDependencies:
       '@analys/convert':
         specifier: workspace:^
@@ -869,9 +869,6 @@ packages:
   '@analys/convert@0.5.16':
     resolution: {integrity: sha512-YAria0eCAtq01zs20mNpyTXrcRPReIG5bxRejfMAdrLNq5kXxMxe0T2rZCLErJXguPrCObI3IQ9q+xAp42FBWQ==}
 
-  '@analys/convert@0.6.14':
-    resolution: {integrity: sha512-WCkMzRLd2O4FNmVojF1zXaOX4QH2DTJ3YOgnBmKTm4neSDakbWHD4WTi8pxK6q+LMogDJfKG7aAzwTN+e9Ig8g==}
-
   '@analys/convert@0.7.2':
     resolution: {integrity: sha512-EjkraClIRD39wO0XDDbNBjh7szHP9Bx1C3z4xg6DeFI5+72wlRfNYwARpnhen5Vh9HeiKPPhn7Vg5C7tx7PDog==}
 
@@ -895,9 +892,6 @@ packages:
 
   '@analys/crostab-lookup@0.7.2':
     resolution: {integrity: sha512-q7NP1pgrSLg27lZEXyPFta7L93eveyDPO7wFe54J0xoVWFDQ1LhtR0Pat/0grUHJB0i3s2KvO7pIrYDsSBW1Yg==}
-
-  '@analys/crostab-mapper@0.6.14':
-    resolution: {integrity: sha512-4+2QQI4hpx5FQnxSu+aVONx1jzQ+cey+qm1AZBcwclZyQ6UPHIpB12zrm9QqZ+LZ2leYErDOHPBEFE61ex/Frg==}
 
   '@analys/crostab-mapper@0.7.2':
     resolution: {integrity: sha512-tnENeYm+vOG8zMzc5CIx6TaVMbBJqcCq8eiBzYcvjFZ/V2w3c4RNh9gf8p6xArsPq5N+LC4e6jy9hvgRMuDuoA==}
@@ -962,17 +956,11 @@ packages:
   '@analys/formula@0.5.16':
     resolution: {integrity: sha512-fbIJtSuHTTQ4Y1Ijg5Ss/kxq707R+zTUAoJwdwQ4NU6J9cG1sv+cKfQAprCI283obLIZIunwZbB1IL/QOnADVg==}
 
-  '@analys/formula@0.6.14':
-    resolution: {integrity: sha512-jzFz2o2eTxcBTqanxgrFhLkeyr8OMkKKRzGtofJXD88Uu+MezLgvIx/5FGenT9UxPT0gx/NNfYpEspkLMPqNfg==}
-
   '@analys/formula@0.7.2':
     resolution: {integrity: sha512-rkFLnqCPrnlqxbvHaWk8sZ3v96ear3rAAIPkaWi9h55ImCiTaXSGku76wGrmkCx0x10oC7WGvLYy6UANWw9KNQ==}
 
   '@analys/group@0.5.16':
     resolution: {integrity: sha512-sB68277prCWUN1mb/5pmu4Crs8l+x3ungEtVlv1NK+VDoNsopp+5M018w5GO4KwmLLsjZws4EUoO7G/7oG8Www==}
-
-  '@analys/group@0.6.14':
-    resolution: {integrity: sha512-jwYnXT4i3/DdrBoEQ5n+am9gEQaUAi/XR1t9ddCb3hAJ7CNgi9p6VZ//YKU3Xbs8+pJ2lZdUKHpUo98FIbcKwQ==}
 
   '@analys/group@0.7.2':
     resolution: {integrity: sha512-WA/nxjwdbcIe+Ee1ASeLQiUSJVQjvs2j0j6WXIHjOnb7izlG1pa9t3erUbnzRL+oQi3kvNhJ1DI7bi4hTJjykQ==}
@@ -1001,9 +989,6 @@ packages:
   '@analys/table-chips@0.5.16':
     resolution: {integrity: sha512-fifBWmQiFaVlH9xkR7hat5rfSEbO+uWr+JdCQr8WkEinIxdCyqlhQW23lIGMzMLe9HVdJZ0wmC/oZmB+6AiF0w==}
 
-  '@analys/table-chips@0.6.14':
-    resolution: {integrity: sha512-oOVOOE/mquG1LrmUGOIxrOalEUmM77Xy2yrDMdTLt4THqqlaFuc7dR34VZg95CntT/jRmOcas3acGAlmXbse/A==}
-
   '@analys/table-chips@0.7.2':
     resolution: {integrity: sha512-SuF9WhLTNUOkVEkdIZuTwvtIHLrGegNOivBWO7cnv14lQs6ughDoj84TxnvNO3yh+Ox4PnSsLrKNp92zkwe6+g==}
 
@@ -1022,26 +1007,17 @@ packages:
   '@analys/table-find@0.5.16':
     resolution: {integrity: sha512-9YsV8Q/bv64pSOexIq6DCSKw4f0NL+Ry/fYRiFXWNqy+W6Al+yijgUYr2jK2072IZb8HqXee2hX/Ca4Flb/aYw==}
 
-  '@analys/table-find@0.6.14':
-    resolution: {integrity: sha512-YIvKLwK4YWh4O41PNgwQevPeLRxrAdFZSI1S0nyn/Kkx9IhcPaSYOK2/g9PywFaeByVHM8st4WZjYX6JugByLw==}
-
   '@analys/table-find@0.7.2':
     resolution: {integrity: sha512-AVr105oAL6EQYlkYbvH7hXI/ZRiXHadOYFTDWdLXSIigtM7if1+IQG3fkaJ60WF/fF6eutRQA0kH77+w8khq8w==}
 
   '@analys/table-formula@0.5.16':
     resolution: {integrity: sha512-KAmz9Mz91a0emCVhMNj1hqrNsrNGOHlahq+A40wth6SNxtEJrlULPYniLNYVQgz2hdAHoXbIobjMQqJvXkPJDQ==}
 
-  '@analys/table-formula@0.6.14':
-    resolution: {integrity: sha512-2S7rHbnNCDSYPWYhMBODcZN8RLhZH179MRPXWyiqlOWYr+lw/Dn6wkpeRLwZbnx6/31d9blHoPec7hwr8DhAyg==}
-
   '@analys/table-formula@0.7.2':
     resolution: {integrity: sha512-3ndjy+SI4ogSQ3tk3utAYZUMB14aW8eV+8dUPlJcy7adKqOD4xcVdex5XJH9sli62HK3QbiiYaCsUQ9g7IY0Jw==}
 
   '@analys/table-group@0.5.16':
     resolution: {integrity: sha512-WLGCSVEPw4JQHoDKfJeDDQBAtxQ87fAFuOTw5VLmqylaENwWjI4GUslU72NUgBXz1Uv5CbXF5PDkyWSMKPGbGw==}
-
-  '@analys/table-group@0.6.14':
-    resolution: {integrity: sha512-zWvLSOgK/uVRfBuJ9GZzg59PpXxbaQIOlBw+5/76vnn2py3ebYk6kwcPFA0Fg1nneAWSF9gmvn2ykYIzqC5WCA==}
 
   '@analys/table-group@0.7.2':
     resolution: {integrity: sha512-VDCuonPN6xA7HFalkH4h9a01yUPEet83yjnBwO2Yo8AbiveqILajaurrhKFGiuzuLDuBil1UjWyoQZNbIYEG8w==}
@@ -1088,9 +1064,6 @@ packages:
   '@analys/table-pivot@0.5.16':
     resolution: {integrity: sha512-OiinI5Zz1XzBzo3zMvAEgti5wzvCNGUzO8zv5kB3RVTSF+y9Yr7Se0HyqRp1WGuRXx+BKNQTt4+9E+mZl+gU9w==}
 
-  '@analys/table-pivot@0.6.14':
-    resolution: {integrity: sha512-rPqQzYdZgmndlo1qRT2EUiU/Z/nuKY+dWoxI7s+Uvu2KsAiluIS76sMnJPvGADmv9Q4RpRW5/IG8eSBe3dVuZA==}
-
   '@analys/table-pivot@0.7.2':
     resolution: {integrity: sha512-2jfxecceKCEefPXNKGMzHNs4NbEfJ5l6JT4vyH/M9EckwS7dvHF9MYnRSmePdPI/ElPiZ0zhFeqb1LkP1ZNwuA==}
 
@@ -1106,17 +1079,11 @@ packages:
   '@analys/table-types@0.5.16':
     resolution: {integrity: sha512-2Q77NieZ+P9eGaqdepfBxEPiJuqRTU/XPFe/oyt6551Sb0EJQOgGAyA/Jo3iCQD5iaKoW8C2mON43HUgoRivtw==}
 
-  '@analys/table-types@0.6.14':
-    resolution: {integrity: sha512-F5Ejw7W/nPtLMCclTC+whbN1Z9qt7anQPpQXYFEtrr2HN/RGX8NXVIhRfCkKfwnJYumIXkv9H2+mGuxJe/VeXA==}
-
   '@analys/table-types@0.7.2':
     resolution: {integrity: sha512-C9M0eeZ6oG6jzlq4067thPnmq/0AnjYAZbIxKH/I556FuzyFQMX6UL6tGl5pyJ94CzkSURI1Sd2KPfav8ARIUg==}
 
   '@analys/table@0.5.16':
     resolution: {integrity: sha512-6icHSy3OYqUHuRHVDHXnFfblivNFhlY6CEIPzBdzU2moitVqozjn2qYvPlaFHhs0mIKlZlo24+8pH9uu/oeu/A==}
-
-  '@analys/table@0.6.14':
-    resolution: {integrity: sha512-FNvCxI5+lg2Ft9fMEI6ietrEiMEWmyCtZ5S3DhWgKuXlT65AknPdYvuHWeS6/B8EP5Dhh9dUX2ul/RFuT14NyA==}
 
   '@analys/table@0.7.2':
     resolution: {integrity: sha512-c+/eTz1N8k4yL405yi+7WQyC1hm7ziJIhPikZRoznDS2ARg0PK6rbPhhXo8BGFKXwRWBj97MPciEBVOgrTQYYQ==}
@@ -1221,9 +1188,6 @@ packages:
 
   '@aryth/distinct-matrix@0.5.10':
     resolution: {integrity: sha512-6Tq5JTIgMIrTgvKXasmozvbhWglHbU/3l2NuEX1rfc4si3Gh4ZKVx95rSk7okZHB6Ma4CSYRFbNTmVlf5/wZ9g==}
-
-  '@aryth/distinct-matrix@0.6.9':
-    resolution: {integrity: sha512-HgX4XAUpP2uZoe84kwYoWv/Z5CtNk0IE+y0jKXaoMiwAGd6nM+vPHpZ2Lcg7YmXCA/Kmmum/2pw77/+h0kzoFw==}
 
   '@aryth/distinct-matrix@0.7.3':
     resolution: {integrity: sha512-r4HQYBbOWJMIfydcy719rVSCbwv1LqCcBOdiSTNesMRb7fEipNuoUFk7X1UfBcooneZVonYI2nETR/mXDzg0TQ==}
@@ -1460,9 +1424,6 @@ packages:
     resolution: {integrity: sha512-oGB+UxlgWcgQkgwo8GcEGwemoTFt3FIO9ababBmaGwXIoBKZ+GTy0pP185beGg7Llih/NSHSV2XAs1lnznocSg==}
     engines: {node: '>= 8'}
 
-  '@palett/cards@0.10.5':
-    resolution: {integrity: sha512-VIR+dwyNAmh06j/kR/ZzcNcpI86uTrd3uQFIVrbyd5NSflv4zG6hSmBV66y1IGqzgLQukDiCrCJvzpd7D9IyWQ==}
-
   '@palett/cards@0.11.6':
     resolution: {integrity: sha512-TQsTYhqOTOBv1O0h5DyRX6sMOHAY55HxIRFK3jXa9UrSo12IcQ6odT0ZlBIJGYZRMoMoUKUQTANCJY19wiAbCA==}
 
@@ -1473,14 +1434,8 @@ packages:
   '@palett/cards@0.9.19':
     resolution: {integrity: sha512-B3jeojY+kbaUhnY53JNJJtOwx4N5KwOHb8kplKUKSTT2/mq0IKGaVWKQz48xJNE8ODeEFKpmuN9koSY6D2kxRA==}
 
-  '@palett/color-algebra@0.10.6':
-    resolution: {integrity: sha512-/llnfqQODaxsS7LyAnK/Uw3FwcvHtPp4YqPAbbdz/V9iynk6xWBXd3O4iyub8xQb4K+YTKAVkRvBvwsL7Izq9g==}
-
   '@palett/color-algebra@0.9.19':
     resolution: {integrity: sha512-bbLu9B1fgDJ4kewc3xxZWkRx7o/ENY513wFd4/D7TfOyV6o8Pg0aq6UzaQs0IV7pJaQMLVdqcrV0AJ6JpQwAbg==}
-
-  '@palett/color-space@0.10.5':
-    resolution: {integrity: sha512-B+Xz4ikbvefEN7X4b9Gj3rNJE15Z+ioeQjZxY480bUwJEHSM8W0aqKJV+OKU0GT1q2WEwICN0/MjqTPE5NYE/g==}
 
   '@palett/color-space@0.12.0':
     resolution: {integrity: sha512-ehXPJLlOiR5+YUkvy4/jeF1YUkdRRGIhT4g/6TuhaBnr4aVtaB9DHRbVW32byUwT+NuYUwehSHgsMTX4Oei17A==}
@@ -1488,9 +1443,6 @@ packages:
 
   '@palett/color-space@0.9.19':
     resolution: {integrity: sha512-RLIrgvAaEc9kdXZn6JuXxscYriJhoFIxBceLYdo94AFLcUWNXtUwIfC7H+n7gVrS3oLyzGJq4Q9BW6qNZimRpg==}
-
-  '@palett/convert@0.10.5':
-    resolution: {integrity: sha512-h3Zj1e2g8HakJKDK7ChwbWF/0wyRR8N6e0Aw5PcUj3bqJOFKm/CLDXFB4lZ7epQ91BXzX7cBjPjURvDwXinGhg==}
 
   '@palett/convert@0.11.6':
     resolution: {integrity: sha512-8elCwcLDwNcZhis+4ey4DR5pXb3QRszWFl/oE3xLY/SGwCaUGONektpmYjV2iWE8Bf/REvqqfG5AwCA/vEOeEw==}
@@ -1502,9 +1454,6 @@ packages:
   '@palett/convert@0.9.19':
     resolution: {integrity: sha512-D8/zOH9MLC7Oy9EmBLUhwpNft0kxN9cydjswKPqZRYv0QZ3bkp8Tb6yTKRV+gQ+M6FQ1SV3lhVNkVHDoLQ96GA==}
 
-  '@palett/dye@0.10.5':
-    resolution: {integrity: sha512-S71OdXoOcXA5wBdsysUvidEdQDuUlpMEsEVg6QgBkTC/8RMjOtwPu/2zSdwP5Ues286Bm3hcOXtF2ne9WWv39w==}
-
   '@palett/dye@0.11.6':
     resolution: {integrity: sha512-GZPob9Flg3iB7Gu3jp7bB7Z3ccg6ARIj9QfydPYlgUC1kMl+wmWSKXltEqGc8ffv75d2GCOkxFLEad+1CGTrNA==}
 
@@ -1514,9 +1463,6 @@ packages:
 
   '@palett/dye@0.9.19':
     resolution: {integrity: sha512-pe3TavJvhkuJf7zofckWlxLUOoPqXdi9tI5DILp0dS/cnWAHS+4P0FYMhg60yu1rTK1JxCr12AChH2dRHVVyVw==}
-
-  '@palett/enum-ansi-codes@0.10.6':
-    resolution: {integrity: sha512-0RrZBH0J9s10EaVRoMfV/y08+ypPOzHm3y6UCnAZ2Epq75yAe6JiFJ5vD9adp4ePp1ThxaYLV23NRtiGLNsLtg==}
 
   '@palett/enum-ansi-codes@0.11.6':
     resolution: {integrity: sha512-QcO9p6wu+DrD64EcTRL9+gBkW17Odp8wrXtRRAQyGlYvFuk5rrDzB0M2veyle9gssCcjT8akB0Ye3eZ044RZ5w==}
@@ -1529,9 +1475,6 @@ packages:
 
   '@palett/enum-color-cards@0.12.0':
     resolution: {integrity: sha512-GKPP1EZKlAbmrOpoSjlYRg6qzJWrAN1/XwCrc2x+5ZtbHD5fhAEsGOWTqAQQnE1EHfMysWBpbwctjY0KhNuplg==}
-
-  '@palett/enum-color-space@0.10.5':
-    resolution: {integrity: sha512-FepZHDkkSin3bIJMWrHRElAbvVn3lief/KUNiHaL1+3b4NjnzWkR2DN4ZCyY/LBp64vup4u1yJtvlMP/V5w+vw==}
 
   '@palett/enum-color-space@0.11.6':
     resolution: {integrity: sha512-yUhmHLAn1g4gzCkG3hF1BX/wCi8GzGBtE1lDDpTbv1UmRCmSvhKKbMW2OcISKyzblzCntivMRFqmc686uCCXIw==}
@@ -1550,9 +1493,6 @@ packages:
 
   '@palett/enum-colorant-modes@0.9.19':
     resolution: {integrity: sha512-vMZyLk00e3+3swk9tp9FpFSibnlXBItgAxbvkFDV4mhiUNkpnrb37CkuedywH3fR83wpf2gx9Sv+MK2ggLvUqg==}
-
-  '@palett/enum-font-effects@0.10.6':
-    resolution: {integrity: sha512-gicFRy/qEE/73fqElqSTobh8H17Oe8qpYHmi5WKTvw98K7ib9Ma71j0EuJVPtz+hueF01SrLy3oYAbbYuzbriw==}
 
   '@palett/enum-font-effects@0.11.6':
     resolution: {integrity: sha512-CERi101LJfo99hIVFlaJSzGW8t9Y/BOQWHTPsYfrlRO7wNc6jiaCxNB1kySNTSoJcZUgUHxQcLU/9VpHF3zI9g==}
@@ -1587,9 +1527,6 @@ packages:
   '@palett/fluo-vector@0.9.19':
     resolution: {integrity: sha512-//J0KkinpGGqEn34Aq0SWrJv8icJ5Yf0Yo973DT5k5eLQSQCBFbQHjOlYo8T9FDI3zfrzxuLa82Rsft6XXYNZQ==}
 
-  '@palett/fluo@0.10.5':
-    resolution: {integrity: sha512-waMEgBtx6TRIsi/4DdH00poO4SCt6f2yXaIIWGpTG4P6EoN2WVWW+nCTv5hDC3JTAjqTy8Lu+Z7x1F9WfAK3hA==}
-
   '@palett/fluo@0.11.6':
     resolution: {integrity: sha512-x/tJPadhLLdnaCvvdjAEG+BkIus0YwWYhlVyujHYJnaqXtl/ooNyte7NtJieNqfWIn7Rg+wN77ZyX0OkboXYeQ==}
 
@@ -1604,9 +1541,6 @@ packages:
     resolution: {integrity: sha512-/6hp6cK7lVnpuQk3Ha3jtvCotOxD7Y1GPwBrIcNcQnbhCnqtS4nRFbq/qh+Hg9Gwpu/sPQ6/aEmo4GVhHp4axw==}
     engines: {node: '>=22.0.0'}
 
-  '@palett/presets@0.10.5':
-    resolution: {integrity: sha512-A9M7MsRo74kC7dGZecjlWSFNHYEDo4dX8grHtJ33IomaYe5De1HJUO0INbm0kfOzjEhtwC9ojkCxtBUhQ3bXZA==}
-
   '@palett/presets@0.11.6':
     resolution: {integrity: sha512-1ZpbNwD8ivmFVsNu6bcQCbiIaemfaG5e+ESzeYs5mGNtDjmoKNsBcSpnwaAQ9NDXk1pWf0BOkRibHtatA376SA==}
 
@@ -1616,9 +1550,6 @@ packages:
 
   '@palett/presets@0.9.19':
     resolution: {integrity: sha512-fEpOt9CxrHENyYLSoEA4eLm1OepDPBgnus2cieaoxKJl9m6pwSwWT7GgOBMKPJ8bBVg3JCKyQzrBvSZqdGxRMA==}
-
-  '@palett/projector@0.10.5':
-    resolution: {integrity: sha512-AK/Ifnu5hs/KUvSJXErvGLMG7teL37LK7Oio95mGsvhCclkcKTXveUr8VG9IaeoZs66H2eRPKlZ40JxMgGO6HQ==}
 
   '@palett/projector@0.11.6':
     resolution: {integrity: sha512-H3VITGjyaF2tyYotNhWj+Gs9qVqVJ2cBOXazqLGfA4OgWGzvJcCrU+trPG2sHDTOzYGv/wnAgsapIcLLn6q9zA==}
@@ -1640,9 +1571,6 @@ packages:
   '@palett/table@0.12.0':
     resolution: {integrity: sha512-/q1C2TKYCBivFa5mmSHbb1RbTxfkEix6WHPuDdE/ySBQsW6JSQkD6JfKv0/2Z6k2NoG7EDrp03GPpj+C6WKvqA==}
     engines: {node: '>=22.0.0'}
-
-  '@palett/util-ansi@0.10.5':
-    resolution: {integrity: sha512-R3bXesXpChCcZGssLQXvSRRXW3Qq4YJsLOenGepkZsys7g5RDW6PQE/LROXAuRZrQSuUtASYaVQCPfqVMvDWSQ==}
 
   '@palett/util-ansi@0.11.6':
     resolution: {integrity: sha512-ZSzxgDkRf0YjZ2IpxGEeiUVR8zZwKRryVt5877Js414SpBSNYPt+8I9+6Dc/I70wrPuxFmN3LYTcgRz+J7gorA==}
@@ -1672,98 +1600,130 @@ packages:
       rollup:
         optional: true
 
-  '@rollup/rollup-android-arm-eabi@4.25.0':
-    resolution: {integrity: sha512-CC/ZqFZwlAIbU1wUPisHyV/XRc5RydFrNLtgl3dGYskdwPZdt4HERtKm50a/+DtTlKeCq9IXFEWR+P6blwjqBA==}
+  '@rollup/rollup-android-arm-eabi@4.59.0':
+    resolution: {integrity: sha512-upnNBkA6ZH2VKGcBj9Fyl9IGNPULcjXRlg0LLeaioQWueH30p6IXtJEbKAgvyv+mJaMxSm1l6xwDXYjpEMiLMg==}
     cpu: [arm]
     os: [android]
 
-  '@rollup/rollup-android-arm64@4.25.0':
-    resolution: {integrity: sha512-/Y76tmLGUJqVBXXCfVS8Q8FJqYGhgH4wl4qTA24E9v/IJM0XvJCGQVSW1QZ4J+VURO9h8YCa28sTFacZXwK7Rg==}
+  '@rollup/rollup-android-arm64@4.59.0':
+    resolution: {integrity: sha512-hZ+Zxj3SySm4A/DylsDKZAeVg0mvi++0PYVceVyX7hemkw7OreKdCvW2oQ3T1FMZvCaQXqOTHb8qmBShoqk69Q==}
     cpu: [arm64]
     os: [android]
 
-  '@rollup/rollup-darwin-arm64@4.25.0':
-    resolution: {integrity: sha512-YVT6L3UrKTlC0FpCZd0MGA7NVdp7YNaEqkENbWQ7AOVOqd/7VzyHpgIpc1mIaxRAo1ZsJRH45fq8j4N63I/vvg==}
+  '@rollup/rollup-darwin-arm64@4.59.0':
+    resolution: {integrity: sha512-W2Psnbh1J8ZJw0xKAd8zdNgF9HRLkdWwwdWqubSVk0pUuQkoHnv7rx4GiF9rT4t5DIZGAsConRE3AxCdJ4m8rg==}
     cpu: [arm64]
     os: [darwin]
 
-  '@rollup/rollup-darwin-x64@4.25.0':
-    resolution: {integrity: sha512-ZRL+gexs3+ZmmWmGKEU43Bdn67kWnMeWXLFhcVv5Un8FQcx38yulHBA7XR2+KQdYIOtD0yZDWBCudmfj6lQJoA==}
+  '@rollup/rollup-darwin-x64@4.59.0':
+    resolution: {integrity: sha512-ZW2KkwlS4lwTv7ZVsYDiARfFCnSGhzYPdiOU4IM2fDbL+QGlyAbjgSFuqNRbSthybLbIJ915UtZBtmuLrQAT/w==}
     cpu: [x64]
     os: [darwin]
 
-  '@rollup/rollup-freebsd-arm64@4.25.0':
-    resolution: {integrity: sha512-xpEIXhiP27EAylEpreCozozsxWQ2TJbOLSivGfXhU4G1TBVEYtUPi2pOZBnvGXHyOdLAUUhPnJzH3ah5cqF01g==}
+  '@rollup/rollup-freebsd-arm64@4.59.0':
+    resolution: {integrity: sha512-EsKaJ5ytAu9jI3lonzn3BgG8iRBjV4LxZexygcQbpiU0wU0ATxhNVEpXKfUa0pS05gTcSDMKpn3Sx+QB9RlTTA==}
     cpu: [arm64]
     os: [freebsd]
 
-  '@rollup/rollup-freebsd-x64@4.25.0':
-    resolution: {integrity: sha512-sC5FsmZGlJv5dOcURrsnIK7ngc3Kirnx3as2XU9uER+zjfyqIjdcMVgzy4cOawhsssqzoAX19qmxgJ8a14Qrqw==}
+  '@rollup/rollup-freebsd-x64@4.59.0':
+    resolution: {integrity: sha512-d3DuZi2KzTMjImrxoHIAODUZYoUUMsuUiY4SRRcJy6NJoZ6iIqWnJu9IScV9jXysyGMVuW+KNzZvBLOcpdl3Vg==}
     cpu: [x64]
     os: [freebsd]
 
-  '@rollup/rollup-linux-arm-gnueabihf@4.25.0':
-    resolution: {integrity: sha512-uD/dbLSs1BEPzg564TpRAQ/YvTnCds2XxyOndAO8nJhaQcqQGFgv/DAVko/ZHap3boCvxnzYMa3mTkV/B/3SWA==}
+  '@rollup/rollup-linux-arm-gnueabihf@4.59.0':
+    resolution: {integrity: sha512-t4ONHboXi/3E0rT6OZl1pKbl2Vgxf9vJfWgmUoCEVQVxhW6Cw/c8I6hbbu7DAvgp82RKiH7TpLwxnJeKv2pbsw==}
     cpu: [arm]
     os: [linux]
 
-  '@rollup/rollup-linux-arm-musleabihf@4.25.0':
-    resolution: {integrity: sha512-ZVt/XkrDlQWegDWrwyC3l0OfAF7yeJUF4fq5RMS07YM72BlSfn2fQQ6lPyBNjt+YbczMguPiJoCfaQC2dnflpQ==}
+  '@rollup/rollup-linux-arm-musleabihf@4.59.0':
+    resolution: {integrity: sha512-CikFT7aYPA2ufMD086cVORBYGHffBo4K8MQ4uPS/ZnY54GKj36i196u8U+aDVT2LX4eSMbyHtyOh7D7Zvk2VvA==}
     cpu: [arm]
     os: [linux]
 
-  '@rollup/rollup-linux-arm64-gnu@4.25.0':
-    resolution: {integrity: sha512-qboZ+T0gHAW2kkSDPHxu7quaFaaBlynODXpBVnPxUgvWYaE84xgCKAPEYE+fSMd3Zv5PyFZR+L0tCdYCMAtG0A==}
+  '@rollup/rollup-linux-arm64-gnu@4.59.0':
+    resolution: {integrity: sha512-jYgUGk5aLd1nUb1CtQ8E+t5JhLc9x5WdBKew9ZgAXg7DBk0ZHErLHdXM24rfX+bKrFe+Xp5YuJo54I5HFjGDAA==}
     cpu: [arm64]
     os: [linux]
 
-  '@rollup/rollup-linux-arm64-musl@4.25.0':
-    resolution: {integrity: sha512-ndWTSEmAaKr88dBuogGH2NZaxe7u2rDoArsejNslugHZ+r44NfWiwjzizVS1nUOHo+n1Z6qV3X60rqE/HlISgw==}
+  '@rollup/rollup-linux-arm64-musl@4.59.0':
+    resolution: {integrity: sha512-peZRVEdnFWZ5Bh2KeumKG9ty7aCXzzEsHShOZEFiCQlDEepP1dpUl/SrUNXNg13UmZl+gzVDPsiCwnV1uI0RUA==}
     cpu: [arm64]
     os: [linux]
 
-  '@rollup/rollup-linux-powerpc64le-gnu@4.25.0':
-    resolution: {integrity: sha512-BVSQvVa2v5hKwJSy6X7W1fjDex6yZnNKy3Kx1JGimccHft6HV0THTwNtC2zawtNXKUu+S5CjXslilYdKBAadzA==}
+  '@rollup/rollup-linux-loong64-gnu@4.59.0':
+    resolution: {integrity: sha512-gbUSW/97f7+r4gHy3Jlup8zDG190AuodsWnNiXErp9mT90iCy9NKKU0Xwx5k8VlRAIV2uU9CsMnEFg/xXaOfXg==}
+    cpu: [loong64]
+    os: [linux]
+
+  '@rollup/rollup-linux-loong64-musl@4.59.0':
+    resolution: {integrity: sha512-yTRONe79E+o0FWFijasoTjtzG9EBedFXJMl888NBEDCDV9I2wGbFFfJQQe63OijbFCUZqxpHz1GzpbtSFikJ4Q==}
+    cpu: [loong64]
+    os: [linux]
+
+  '@rollup/rollup-linux-ppc64-gnu@4.59.0':
+    resolution: {integrity: sha512-sw1o3tfyk12k3OEpRddF68a1unZ5VCN7zoTNtSn2KndUE+ea3m3ROOKRCZxEpmT9nsGnogpFP9x6mnLTCaoLkA==}
     cpu: [ppc64]
     os: [linux]
 
-  '@rollup/rollup-linux-riscv64-gnu@4.25.0':
-    resolution: {integrity: sha512-G4hTREQrIdeV0PE2JruzI+vXdRnaK1pg64hemHq2v5fhv8C7WjVaeXc9P5i4Q5UC06d/L+zA0mszYIKl+wY8oA==}
+  '@rollup/rollup-linux-ppc64-musl@4.59.0':
+    resolution: {integrity: sha512-+2kLtQ4xT3AiIxkzFVFXfsmlZiG5FXYW7ZyIIvGA7Bdeuh9Z0aN4hVyXS/G1E9bTP/vqszNIN/pUKCk/BTHsKA==}
+    cpu: [ppc64]
+    os: [linux]
+
+  '@rollup/rollup-linux-riscv64-gnu@4.59.0':
+    resolution: {integrity: sha512-NDYMpsXYJJaj+I7UdwIuHHNxXZ/b/N2hR15NyH3m2qAtb/hHPA4g4SuuvrdxetTdndfj9b1WOmy73kcPRoERUg==}
     cpu: [riscv64]
     os: [linux]
 
-  '@rollup/rollup-linux-s390x-gnu@4.25.0':
-    resolution: {integrity: sha512-9T/w0kQ+upxdkFL9zPVB6zy9vWW1deA3g8IauJxojN4bnz5FwSsUAD034KpXIVX5j5p/rn6XqumBMxfRkcHapQ==}
+  '@rollup/rollup-linux-riscv64-musl@4.59.0':
+    resolution: {integrity: sha512-nLckB8WOqHIf1bhymk+oHxvM9D3tyPndZH8i8+35p/1YiVoVswPid2yLzgX7ZJP0KQvnkhM4H6QZ5m0LzbyIAg==}
+    cpu: [riscv64]
+    os: [linux]
+
+  '@rollup/rollup-linux-s390x-gnu@4.59.0':
+    resolution: {integrity: sha512-oF87Ie3uAIvORFBpwnCvUzdeYUqi2wY6jRFWJAy1qus/udHFYIkplYRW+wo+GRUP4sKzYdmE1Y3+rY5Gc4ZO+w==}
     cpu: [s390x]
     os: [linux]
 
-  '@rollup/rollup-linux-x64-gnu@4.25.0':
-    resolution: {integrity: sha512-ThcnU0EcMDn+J4B9LD++OgBYxZusuA7iemIIiz5yzEcFg04VZFzdFjuwPdlURmYPZw+fgVrFzj4CA64jSTG4Ig==}
+  '@rollup/rollup-linux-x64-gnu@4.59.0':
+    resolution: {integrity: sha512-3AHmtQq/ppNuUspKAlvA8HtLybkDflkMuLK4DPo77DfthRb71V84/c4MlWJXixZz4uruIH4uaa07IqoAkG64fg==}
     cpu: [x64]
     os: [linux]
 
-  '@rollup/rollup-linux-x64-musl@4.25.0':
-    resolution: {integrity: sha512-zx71aY2oQxGxAT1JShfhNG79PnjYhMC6voAjzpu/xmMjDnKNf6Nl/xv7YaB/9SIa9jDYf8RBPWEnjcdlhlv1rQ==}
+  '@rollup/rollup-linux-x64-musl@4.59.0':
+    resolution: {integrity: sha512-2UdiwS/9cTAx7qIUZB/fWtToJwvt0Vbo0zmnYt7ED35KPg13Q0ym1g442THLC7VyI6JfYTP4PiSOWyoMdV2/xg==}
     cpu: [x64]
     os: [linux]
 
-  '@rollup/rollup-win32-arm64-msvc@4.25.0':
-    resolution: {integrity: sha512-JT8tcjNocMs4CylWY/CxVLnv8e1lE7ff1fi6kbGocWwxDq9pj30IJ28Peb+Y8yiPNSF28oad42ApJB8oUkwGww==}
+  '@rollup/rollup-openbsd-x64@4.59.0':
+    resolution: {integrity: sha512-M3bLRAVk6GOwFlPTIxVBSYKUaqfLrn8l0psKinkCFxl4lQvOSz8ZrKDz2gxcBwHFpci0B6rttydI4IpS4IS/jQ==}
+    cpu: [x64]
+    os: [openbsd]
+
+  '@rollup/rollup-openharmony-arm64@4.59.0':
+    resolution: {integrity: sha512-tt9KBJqaqp5i5HUZzoafHZX8b5Q2Fe7UjYERADll83O4fGqJ49O1FsL6LpdzVFQcpwvnyd0i+K/VSwu/o/nWlA==}
+    cpu: [arm64]
+    os: [openharmony]
+
+  '@rollup/rollup-win32-arm64-msvc@4.59.0':
+    resolution: {integrity: sha512-V5B6mG7OrGTwnxaNUzZTDTjDS7F75PO1ae6MJYdiMu60sq0CqN5CVeVsbhPxalupvTX8gXVSU9gq+Rx1/hvu6A==}
     cpu: [arm64]
     os: [win32]
 
-  '@rollup/rollup-win32-ia32-msvc@4.25.0':
-    resolution: {integrity: sha512-dRLjLsO3dNOfSN6tjyVlG+Msm4IiZnGkuZ7G5NmpzwF9oOc582FZG05+UdfTbz5Jd4buK/wMb6UeHFhG18+OEg==}
+  '@rollup/rollup-win32-ia32-msvc@4.59.0':
+    resolution: {integrity: sha512-UKFMHPuM9R0iBegwzKF4y0C4J9u8C6MEJgFuXTBerMk7EJ92GFVFYBfOZaSGLu6COf7FxpQNqhNS4c4icUPqxA==}
     cpu: [ia32]
     os: [win32]
 
-  '@rollup/rollup-win32-x64-msvc@4.25.0':
-    resolution: {integrity: sha512-/RqrIFtLB926frMhZD0a5oDa4eFIbyNEwLLloMTEjmqfwZWXywwVVOVmwTsuyhC9HKkVEZcOOi+KV4U9wmOdlg==}
+  '@rollup/rollup-win32-x64-gnu@4.59.0':
+    resolution: {integrity: sha512-laBkYlSS1n2L8fSo1thDNGrCTQMmxjYY5G0WFWjFFYZkKPjsMBsgJfGf4TLxXrF6RyhI60L8TMOjBMvXiTcxeA==}
     cpu: [x64]
     os: [win32]
 
-  '@spare/arc@0.14.29':
-    resolution: {integrity: sha512-sw2q/MlYdVIsbus7OpQ80SSrhc414JHykIrIqQvX7SBq8dDQ9UN5YSx3S4wdakVuWDAs+daID2ztBcloRzPR+g==}
+  '@rollup/rollup-win32-x64-msvc@4.59.0':
+    resolution: {integrity: sha512-2HRCml6OztYXyJXAvdDXPKcawukWY2GpR5/nxKp4iBgiO3wcoEGkAaqctIbZcNB6KlUQBIqt8VYkNSj2397EfA==}
+    cpu: [x64]
+    os: [win32]
 
   '@spare/arc@0.15.16':
     resolution: {integrity: sha512-+/R3CBXt37MOXazPxc2TrtEFQcNhhtW0q+RQomDbJmV1dPFhFfEqeK1RlamK+AFJrpgUWB78E2GGvhnFBxHyVA==}
@@ -1793,9 +1753,6 @@ packages:
   '@spare/deco-config@0.13.7':
     resolution: {integrity: sha512-oY5KsIMc2H+XD7bBndXwPlvEzTv5Xxu1Y3/z7cfsvtuxuYHH/t69HzrvodEYkg6ZhlwxO6eOy67q1oV7qxI2yA==}
 
-  '@spare/deco-config@0.14.29':
-    resolution: {integrity: sha512-PLVxdVHCCSWcUqlSOBSazoQk2yl9XqjYpv1cjnjM07KY9JxiMC7N8/v9R401kfpn/y0rAG5OHll3WgEssTKaEQ==}
-
   '@spare/deco-config@0.15.16':
     resolution: {integrity: sha512-k75wI+tkIbv2/UK79P0Bj9dggjEFdCV6uNbB+dEGIql/cVdadI7n6R18JSHhTan0TzndVWusOUeYBtLSZwOKMg==}
 
@@ -1824,9 +1781,6 @@ packages:
 
   '@spare/deco-func@0.13.16':
     resolution: {integrity: sha512-Pc244lNO56n47lMO4MT0Mhwf4RgJGYk8fKEw6sIFpNbaw91+KBRr9oNFqTHPZUAsKbcnCJzkUZ/gqomoGc5oFg==}
-
-  '@spare/deco-func@0.14.29':
-    resolution: {integrity: sha512-ObxEAD/y/VLpfJ3q5FuhQSxzFrzhwn9+GANJLeOuvPQkIt6ISY1DZAvwUwwGjMkwlKcrmTpZzfDiGkChOt1wnQ==}
 
   '@spare/deco-func@0.15.16':
     resolution: {integrity: sha512-VKRgrS2Yzj7edlzV8sAuPjLxDurruJNIQohsKYZMFBOXGTzUl8SnrC53fN5tBqcOwP92jTWQFnAzqPmhkWX9xw==}
@@ -1901,9 +1855,6 @@ packages:
   '@spare/enum-chars@0.13.16':
     resolution: {integrity: sha512-WQuc43AMDOtQub72sZx+Ojt1dDMV5lpWVo5isT6i8lPoM34SAc/MXyBH+kmtMvcpss+AKJFCfxycW4aZ5vQu+w==}
 
-  '@spare/enum-chars@0.14.29':
-    resolution: {integrity: sha512-WUg7dxzk1Nbo77iLPBku4clZ4BDzPPQhMh5UzkErSu4JudyK/pxWIPr/iEXvoYqdk7nPhpGmlIBW0gTkUdm5ag==}
-
   '@spare/enum-chars@0.15.16':
     resolution: {integrity: sha512-EEdLTfL3H0BwJ+5xPcP5CMS+ByTRXnmfytGStpRUWvQM+Y40kbx/Zx258iuZ3eajU8nRq81Jfu/ZolF4Q776Dw==}
 
@@ -1948,9 +1899,6 @@ packages:
 
   '@spare/preset-deco@0.13.16':
     resolution: {integrity: sha512-LqKjrKCgv37aDFedATYHG7ZUqTrqfv/o/iF7jQ52JP1pKUVzyXCUmXoLgMcs687fQXl32txRSpQSAKVqUcKhHQ==}
-
-  '@spare/preset-deco@0.14.29':
-    resolution: {integrity: sha512-hm+2FicH1IK4l7JgqbNtcvsOHn+0c0e+LEAigUZ8V6S1Au0E0My95KyRtdrXoQbMpP+LrNDAPOW2mtalxGwTnA==}
 
   '@spare/preset-deco@0.15.16':
     resolution: {integrity: sha512-w8t6ZhYI4LfiJ8rNpsBflwYDwftH4tIS/8r4tNgv1nkJJt+X2QtZZbETwCEgO6mV8z6I2ekuizuERjxPe4X4zg==}
@@ -2002,9 +1950,6 @@ packages:
 
   '@spare/translator@0.13.16':
     resolution: {integrity: sha512-uDUVpqKG/958wrdXLk5JLD3K7PWqaY3+0SrhuzuqxTALc+5skuAC8TC8AtOOs7giHmzPtBNXYxVK7EOPDPZFGA==}
-
-  '@spare/translator@0.14.29':
-    resolution: {integrity: sha512-CDyHpbb09ToqEmcRmzOYt155+BEANLFc31MfRmwNno37jXotNJZcUlPQqwcqrGbANQoC+LMvfqX5YVRJS9YUJA==}
 
   '@spare/translator@0.15.16':
     resolution: {integrity: sha512-QQEVQQAc2mEIQxLCm2aLwuPfPvtoxD2BrbegFs3o7F4s1/Dn00TaTvELwg23J6hznA8l4tNC2SPlkk/lY/X9RA==}
@@ -2231,8 +2176,8 @@ packages:
     resolution: {integrity: sha512-6Jtb8ZlKOkCjnkgdqm1T3to5Uz3EoAKumVsLrtcYTRzcKW51784CQwa2rHj2GfGL3U9wb2pd2VJpifhMcwI0DA==}
     engines: {node: '>=22.0.0'}
 
-  '@types/estree@1.0.6':
-    resolution: {integrity: sha512-AYnb1nQyY49te+VRAVgmzfcgjYS91mY5P0TKUDCLEM+gNnA+3T6rWITXRLYCpahpqSQbN5cE+gHpnPyXjHWxcw==}
+  '@types/estree@1.0.8':
+    resolution: {integrity: sha512-dWHzHa2WqEXI/O1E9OjrocMTKJl2mSrEolh1Iomrv6U+JuNwaHXsXx9bLu5gG7BUWFIN0skIQJQ/L1rIex4X6w==}
 
   '@types/node@12.20.55':
     resolution: {integrity: sha512-J8xLz7q2OFulZ2cyGTLE1TbbZcjpno7FaN6zdJNrgAdrJ+DZzh/uFR6YrTb4C+nXakvud8Q4+rbhoIWlYQbUFQ==}
@@ -2524,9 +2469,6 @@ packages:
 
   '@vect/nested@0.5.23':
     resolution: {integrity: sha512-EPXwSJc4zcdZ873mMRf8KydmGxoD2NVrGQTVZh5Kwk5511Xn5uMypG6pbP9ZYk126zbJTA1VGP3S/iE2siCbKw==}
-
-  '@vect/nested@0.7.20':
-    resolution: {integrity: sha512-H8K+ZAQP9KUHfCAX18FVeq/wHIR9koVNO9c2DPFpzDo87FozbI4b5hXzM/W4ZhEsrOHvekhUhnO6261dHqw6Hg==}
 
   '@vect/nested@0.8.0':
     resolution: {integrity: sha512-Byq09EuGVg8ug3Y5x7zqV9d77W311I4OlOvRMyPTM8O8Hi55PJfs1PIXmzCnoJ8h6z+me8EI6WfaSCSQMgtKHA==}
@@ -3543,8 +3485,8 @@ packages:
     resolution: {integrity: sha512-Ut5Wq98iuN9Ekglzl16LKODizlFb98hj075wzVJojpAduWzbHFVGPWqe+Y/hN2hNBcpgAT4ucpZpCOISrAvIOg==}
     engines: {node: '>=16'}
 
-  rollup@4.25.0:
-    resolution: {integrity: sha512-uVbClXmR6wvx5R1M3Od4utyLUxrmOcEm3pAtMphn73Apq19PDtHpgZoEvqH2YnnaNUuvKmg2DgRd2Sqv+odyqg==}
+  rollup@4.59.0:
+    resolution: {integrity: sha512-2oMpl67a3zCH9H79LeMcbDhXW/UmWG/y2zuqnF2jQq5uq9TbM9TVyXvA4+t+ne2IIkBdrLpAaRQAvo7YI/Yyeg==}
     engines: {node: '>=18.0.0', npm: '>=8.0.0'}
     hasBin: true
 
@@ -3845,28 +3787,6 @@ snapshots:
       '@vect/vector-mapper': 0.5.23
       '@vect/vector-select': 0.5.23
 
-  '@analys/convert@0.6.14':
-    dependencies:
-      '@analys/crostab': 0.6.14
-      '@analys/crostab-mapper': 0.6.14
-      '@analys/table': 0.6.14
-      '@analys/table-index': 0.6.14
-      '@analys/table-init': 0.6.14
-      '@analys/tabular': 0.6.14
-      '@typen/nullish': 0.1.19
-      '@vect/column-getter': 0.6.13
-      '@vect/entries-init': 0.7.20
-      '@vect/entries-unwind': 0.6.13
-      '@vect/nested': 0.7.20
-      '@vect/object-init': 0.7.20
-      '@vect/object-mapper': 0.7.20
-      '@vect/object-select': 0.7.20
-      '@vect/object-update': 0.7.20
-      '@vect/vector-algebra': 0.7.20
-      '@vect/vector-index': 0.7.20
-      '@vect/vector-mapper': 0.7.20
-      '@vect/vector-select': 0.7.20
-
   '@analys/convert@0.7.2':
     dependencies:
       '@analys/crostab': 0.7.2
@@ -3925,10 +3845,6 @@ snapshots:
       '@analys/table-lookup': 0.7.2
       '@vect/entries-init': 0.8.0
       '@vect/object-init': 0.8.0
-
-  '@analys/crostab-mapper@0.6.14':
-    dependencies:
-      '@vect/columns-mapper': 0.7.20
 
   '@analys/crostab-mapper@0.7.2':
     dependencies:
@@ -4065,12 +3981,6 @@ snapshots:
       '@vect/vector-mapper': 0.5.23
       '@vect/vector-select': 0.5.23
 
-  '@analys/formula@0.6.14':
-    dependencies:
-      '@vect/object-init': 0.7.20
-      '@vect/vector-mapper': 0.7.20
-      '@vect/vector-select': 0.7.20
-
   '@analys/formula@0.7.2':
     dependencies:
       '@vect/object-init': 0.8.0
@@ -4085,15 +3995,6 @@ snapshots:
       '@vect/vector-mapper': 0.5.23
       '@vect/vector-merge': 0.5.23
       '@vect/vector-zipper': 0.5.23
-
-  '@analys/group@0.6.14':
-    dependencies:
-      '@analys/enum-pivot-mode': 0.6.14
-      '@analys/util-pivot': 0.6.8
-      '@vect/object-init': 0.7.20
-      '@vect/vector-algebra': 0.7.20
-      '@vect/vector-mapper': 0.7.20
-      '@vect/vector-zipper': 0.7.20
 
   '@analys/group@0.7.2':
     dependencies:
@@ -4161,11 +4062,6 @@ snapshots:
       '@analys/enum-pivot-mode': 0.5.16
       '@analys/util-pivot': 0.5.16
 
-  '@analys/table-chips@0.6.14':
-    dependencies:
-      '@analys/enum-pivot-mode': 0.6.14
-      '@analys/util-pivot': 0.6.8
-
   '@analys/table-chips@0.7.2':
     dependencies:
       '@analys/enum-pivot-mode': 0.7.2
@@ -4193,8 +4089,6 @@ snapshots:
 
   '@analys/table-find@0.5.16': {}
 
-  '@analys/table-find@0.6.14': {}
-
   '@analys/table-find@0.7.2': {}
 
   '@analys/table-formula@0.5.16':
@@ -4204,14 +4098,6 @@ snapshots:
       '@analys/table-init': 0.5.16
       '@analys/table-merge': 0.5.16
       '@spare/deco-func': 0.13.16
-
-  '@analys/table-formula@0.6.14':
-    dependencies:
-      '@analys/formula': 0.6.14
-      '@analys/table-find': 0.6.14
-      '@analys/table-init': 0.6.14
-      '@analys/table-merge': 0.6.8
-      '@spare/deco-func': 0.14.29
 
   '@analys/table-formula@0.7.2':
     dependencies:
@@ -4230,16 +4116,6 @@ snapshots:
       '@analys/tablespec': 0.5.16
       '@vect/matrix': 0.5.23
       '@vect/vector-merge': 0.5.23
-
-  '@analys/table-group@0.6.14':
-    dependencies:
-      '@analys/chips': 0.6.8
-      '@analys/group': 0.6.14
-      '@analys/table-find': 0.6.14
-      '@analys/table-init': 0.6.14
-      '@analys/tablespec': 0.6.14
-      '@vect/matrix': 0.7.20
-      '@vect/vector-algebra': 0.7.20
 
   '@analys/table-group@0.7.2':
     dependencies:
@@ -4327,12 +4203,6 @@ snapshots:
       '@analys/cubic': 0.5.16
       '@analys/tablespec': 0.5.16
 
-  '@analys/table-pivot@0.6.14':
-    dependencies:
-      '@analys/crostab': 0.6.14
-      '@analys/cubic': 0.6.8
-      '@analys/tablespec': 0.6.14
-
   '@analys/table-pivot@0.7.2':
     dependencies:
       '@analys/crostab': 0.7.2
@@ -4380,11 +4250,6 @@ snapshots:
       '@typen/vector-type': 0.1.19
       '@vect/columns-mapper': 0.5.23
 
-  '@analys/table-types@0.6.14':
-    dependencies:
-      '@typen/vector-type': 0.1.19
-      '@vect/columns-mapper': 0.7.20
-
   '@analys/table-types@0.7.2':
     dependencies:
       '@typen/vector-type': 0.1.19
@@ -4419,36 +4284,6 @@ snapshots:
       '@vect/vector-algebra': 0.5.23
       '@vect/vector-mapper': 0.5.23
       '@vect/vector-update': 0.5.23
-
-  '@analys/table@0.6.14':
-    dependencies:
-      '@analys/table-chips': 0.6.14
-      '@analys/table-divide': 0.6.8
-      '@analys/table-filter': 0.6.8
-      '@analys/table-find': 0.6.14
-      '@analys/table-formula': 0.6.14
-      '@analys/table-group': 0.6.14
-      '@analys/table-init': 0.6.14
-      '@analys/table-join': 0.6.8
-      '@analys/table-lookup': 0.6.14
-      '@analys/table-merge': 0.6.8
-      '@analys/table-pivot': 0.6.14
-      '@analys/table-select': 0.6.14
-      '@analys/table-types': 0.6.14
-      '@analys/tabular': 0.6.14
-      '@aryth/comparer': 0.6.9
-      '@aryth/distinct-column': 0.6.9
-      '@aryth/distinct-matrix': 0.6.9
-      '@typen/enum-data-types': 0.1.19
-      '@vect/column-getter': 0.6.13
-      '@vect/column-mapper': 0.7.20
-      '@vect/columns-update': 0.7.20
-      '@vect/matrix': 0.7.20
-      '@vect/matrix-mapper': 0.7.20
-      '@vect/object-init': 0.7.20
-      '@vect/vector-algebra': 0.7.20
-      '@vect/vector-mapper': 0.7.20
-      '@vect/vector-update': 0.7.20
 
   '@analys/table@0.7.2':
     dependencies:
@@ -4737,11 +4572,6 @@ snapshots:
     dependencies:
       '@aryth/util-distinct': 0.5.10
       '@vect/matrix-mapper': 0.6.13
-
-  '@aryth/distinct-matrix@0.6.9':
-    dependencies:
-      '@aryth/util-distinct': 0.6.9
-      '@vect/matrix-mapper': 0.7.20
 
   '@aryth/distinct-matrix@0.7.3':
     dependencies:
@@ -5173,10 +5003,6 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.17.1
 
-  '@palett/cards@0.10.5':
-    dependencies:
-      palett-presets: 0.1.1
-
   '@palett/cards@0.11.6':
     dependencies:
       palett-presets: 0.1.1
@@ -5189,27 +5015,9 @@ snapshots:
     dependencies:
       palett-presets: 0.1.1
 
-  '@palett/color-algebra@0.10.6':
-    dependencies:
-      '@aryth/math': 0.6.9
-
   '@palett/color-algebra@0.9.19':
     dependencies:
       '@aryth/math': 0.6.9
-
-  '@palett/color-space@0.10.5':
-    dependencies:
-      '@analyz/crostab': 0.1.1
-      '@aryth/bound': 0.6.9
-      '@aryth/distinct-column': 0.6.9
-      '@aryth/flopper': 0.6.9
-      '@aryth/math': 0.6.9
-      '@aryth/polar': 0.6.9
-      '@palett/convert': 0.10.5
-      '@vect/columns-indicator': 0.6.13
-      '@vect/matrix-init': 0.7.20
-      '@vect/vector-init': 0.7.20
-      '@vect/vector-mapper': 0.7.20
 
   '@palett/color-space@0.12.0':
     dependencies:
@@ -5239,11 +5047,6 @@ snapshots:
       '@vect/vector-init': 0.7.20
       '@vect/vector-mapper': 0.7.20
 
-  '@palett/convert@0.10.5':
-    dependencies:
-      '@aryth/math': 0.6.9
-      '@ject/oneself': 0.0.17
-
   '@palett/convert@0.11.6':
     dependencies:
       '@aryth/math': 0.6.9
@@ -5258,14 +5061,6 @@ snapshots:
     dependencies:
       '@aryth/math': 0.6.9
       '@ject/oneself': 0.0.17
-
-  '@palett/dye@0.10.5':
-    dependencies:
-      '@ject/oneself': 0.0.17
-      '@palett/enum-ansi-codes': 0.10.6
-      '@palett/enum-color-space': 0.10.5
-      '@palett/enum-font-effects': 0.10.6
-      '@palett/util-ansi': 0.10.5
 
   '@palett/dye@0.11.6':
     dependencies:
@@ -5292,8 +5087,6 @@ snapshots:
       '@palett/enum-font-effects': 0.9.19
       '@palett/util-ansi': 0.9.19
 
-  '@palett/enum-ansi-codes@0.10.6': {}
-
   '@palett/enum-ansi-codes@0.11.6': {}
 
   '@palett/enum-ansi-codes@0.12.0': {}
@@ -5301,8 +5094,6 @@ snapshots:
   '@palett/enum-ansi-codes@0.9.19': {}
 
   '@palett/enum-color-cards@0.12.0': {}
-
-  '@palett/enum-color-space@0.10.5': {}
 
   '@palett/enum-color-space@0.11.6': {}
 
@@ -5321,8 +5112,6 @@ snapshots:
   '@palett/enum-colorant-modes@0.9.19':
     dependencies:
       '@palett/enum-color-space': 0.9.19
-
-  '@palett/enum-font-effects@0.10.6': {}
 
   '@palett/enum-font-effects@0.11.6': {}
 
@@ -5417,29 +5206,6 @@ snapshots:
       '@typen/num-strict': 0.1.19
       '@vect/vector-mapper': 0.7.20
 
-  '@palett/fluo@0.10.5':
-    dependencies:
-      '@palett/dye': 0.10.5
-      '@palett/presets': 0.10.5
-      '@palett/projector': 0.10.5
-      '@spare/arc': 0.14.29
-      '@spare/string-value': 0.14.29
-      '@texting/charset-fullwidth': 0.1.13
-      '@texting/charset-halfwidth': 0.1.13
-      '@texting/regex-phrasing': 0.1.13
-      '@texting/string-value': 0.1.13
-      '@typen/enum-data-types': 0.1.19
-      '@typen/literal': 0.1.19
-      '@typen/nullish': 0.1.19
-      '@typen/num-strict': 0.1.19
-      '@vect/entries': 0.7.20
-      '@vect/entries-init': 0.7.20
-      '@vect/matrix-algebra': 0.7.20
-      '@vect/matrix-index': 0.7.20
-      '@vect/matrix-init': 0.7.20
-      '@vect/object-update': 0.7.20
-      '@vect/vector': 0.7.20
-
   '@palett/fluo@0.11.6':
     dependencies:
       '@palett/dye': 0.11.6
@@ -5524,19 +5290,6 @@ snapshots:
       '@vect/vector-init': 0.8.0
       '@vect/vector-mapper': 0.8.0
 
-  '@palett/presets@0.10.5':
-    dependencies:
-      '@aryth/math': 0.6.9
-      '@aryth/rand': 0.6.9
-      '@ject/oneself': 0.0.17
-      '@palett/cards': 0.10.5
-      '@palett/color-algebra': 0.10.6
-      '@palett/color-space': 0.10.5
-      '@palett/convert': 0.10.5
-      '@palett/dye': 0.10.5
-      '@texting/phrasing': 0.1.13
-      '@vect/vector-init': 0.7.20
-
   '@palett/presets@0.11.6':
     dependencies:
       '@aryth/math': 0.6.9
@@ -5569,15 +5322,6 @@ snapshots:
       '@palett/convert': 0.9.19
       '@texting/phrasing': 0.1.13
       '@vect/vector-init': 0.7.20
-
-  '@palett/projector@0.10.5':
-    dependencies:
-      '@aryth/math': 0.6.9
-      '@ject/oneself': 0.0.17
-      '@palett/convert': 0.10.5
-      '@palett/dye': 0.10.5
-      '@palett/enum-ansi-codes': 0.10.6
-      '@palett/util-ansi': 0.10.5
 
   '@palett/projector@0.11.6':
     dependencies:
@@ -5636,10 +5380,6 @@ snapshots:
       '@vect/vector-stat': 0.8.0
       '@vect/vector-zipper': 0.8.0
 
-  '@palett/util-ansi@0.10.5':
-    dependencies:
-      '@palett/convert': 0.10.5
-
   '@palett/util-ansi@0.11.6':
     dependencies:
       '@palett/convert': 0.11.6
@@ -5652,87 +5392,94 @@ snapshots:
     dependencies:
       '@palett/convert': 0.9.19
 
-  '@rollup/plugin-json@6.1.0(rollup@4.25.0)':
+  '@rollup/plugin-json@6.1.0(rollup@4.59.0)':
     dependencies:
-      '@rollup/pluginutils': 5.1.3(rollup@4.25.0)
+      '@rollup/pluginutils': 5.1.3(rollup@4.59.0)
     optionalDependencies:
-      rollup: 4.25.0
+      rollup: 4.59.0
 
-  '@rollup/pluginutils@5.1.3(rollup@4.25.0)':
+  '@rollup/pluginutils@5.1.3(rollup@4.59.0)':
     dependencies:
-      '@types/estree': 1.0.6
+      '@types/estree': 1.0.8
       estree-walker: 2.0.2
       picomatch: 4.0.2
     optionalDependencies:
-      rollup: 4.25.0
+      rollup: 4.59.0
 
-  '@rollup/rollup-android-arm-eabi@4.25.0':
+  '@rollup/rollup-android-arm-eabi@4.59.0':
     optional: true
 
-  '@rollup/rollup-android-arm64@4.25.0':
+  '@rollup/rollup-android-arm64@4.59.0':
     optional: true
 
-  '@rollup/rollup-darwin-arm64@4.25.0':
+  '@rollup/rollup-darwin-arm64@4.59.0':
     optional: true
 
-  '@rollup/rollup-darwin-x64@4.25.0':
+  '@rollup/rollup-darwin-x64@4.59.0':
     optional: true
 
-  '@rollup/rollup-freebsd-arm64@4.25.0':
+  '@rollup/rollup-freebsd-arm64@4.59.0':
     optional: true
 
-  '@rollup/rollup-freebsd-x64@4.25.0':
+  '@rollup/rollup-freebsd-x64@4.59.0':
     optional: true
 
-  '@rollup/rollup-linux-arm-gnueabihf@4.25.0':
+  '@rollup/rollup-linux-arm-gnueabihf@4.59.0':
     optional: true
 
-  '@rollup/rollup-linux-arm-musleabihf@4.25.0':
+  '@rollup/rollup-linux-arm-musleabihf@4.59.0':
     optional: true
 
-  '@rollup/rollup-linux-arm64-gnu@4.25.0':
+  '@rollup/rollup-linux-arm64-gnu@4.59.0':
     optional: true
 
-  '@rollup/rollup-linux-arm64-musl@4.25.0':
+  '@rollup/rollup-linux-arm64-musl@4.59.0':
     optional: true
 
-  '@rollup/rollup-linux-powerpc64le-gnu@4.25.0':
+  '@rollup/rollup-linux-loong64-gnu@4.59.0':
     optional: true
 
-  '@rollup/rollup-linux-riscv64-gnu@4.25.0':
+  '@rollup/rollup-linux-loong64-musl@4.59.0':
     optional: true
 
-  '@rollup/rollup-linux-s390x-gnu@4.25.0':
+  '@rollup/rollup-linux-ppc64-gnu@4.59.0':
     optional: true
 
-  '@rollup/rollup-linux-x64-gnu@4.25.0':
+  '@rollup/rollup-linux-ppc64-musl@4.59.0':
     optional: true
 
-  '@rollup/rollup-linux-x64-musl@4.25.0':
+  '@rollup/rollup-linux-riscv64-gnu@4.59.0':
     optional: true
 
-  '@rollup/rollup-win32-arm64-msvc@4.25.0':
+  '@rollup/rollup-linux-riscv64-musl@4.59.0':
     optional: true
 
-  '@rollup/rollup-win32-ia32-msvc@4.25.0':
+  '@rollup/rollup-linux-s390x-gnu@4.59.0':
     optional: true
 
-  '@rollup/rollup-win32-x64-msvc@4.25.0':
+  '@rollup/rollup-linux-x64-gnu@4.59.0':
     optional: true
 
-  '@spare/arc@0.14.29':
-    dependencies:
-      '@aryth/bound': 0.6.9
-      '@palett/projector': 0.10.5
-      '@texting/lange': 0.1.13
-      '@texting/padder': 0.1.13
-      '@texting/string-value': 0.1.13
-      '@typen/enum-data-types': 0.1.19
-      '@typen/literal': 0.1.19
-      '@typen/num-strict': 0.1.19
-      '@vect/matrix-index': 0.7.20
-      '@vect/matrix-init': 0.7.20
-      '@vect/vector-indicator': 0.6.13
+  '@rollup/rollup-linux-x64-musl@4.59.0':
+    optional: true
+
+  '@rollup/rollup-openbsd-x64@4.59.0':
+    optional: true
+
+  '@rollup/rollup-openharmony-arm64@4.59.0':
+    optional: true
+
+  '@rollup/rollup-win32-arm64-msvc@4.59.0':
+    optional: true
+
+  '@rollup/rollup-win32-ia32-msvc@4.59.0':
+    optional: true
+
+  '@rollup/rollup-win32-x64-gnu@4.59.0':
+    optional: true
+
+  '@rollup/rollup-win32-x64-msvc@4.59.0':
+    optional: true
 
   '@spare/arc@0.15.16':
     dependencies:
@@ -5800,13 +5547,6 @@ snapshots:
       '@typen/nullish': 0.1.19
       '@vect/object-update': 0.5.23
 
-  '@spare/deco-config@0.14.29':
-    dependencies:
-      '@palett/fluo': 0.10.5
-      '@spare/preset-deco': 0.14.29
-      '@typen/nullish': 0.1.19
-      '@vect/object-update': 0.7.20
-
   '@spare/deco-config@0.15.16':
     dependencies:
       '@palett/fluo': 0.11.6
@@ -5873,18 +5613,6 @@ snapshots:
       '@spare/enum-chars': 0.13.16
       '@spare/preset-deco': 0.13.16
       '@spare/translator': 0.13.16
-      '@texting/lange': 0.1.13
-
-  '@spare/deco-func@0.14.29':
-    dependencies:
-      '@palett/cards': 0.10.5
-      '@palett/convert': 0.10.5
-      '@palett/dye': 0.10.5
-      '@spare/deco-config': 0.14.29
-      '@spare/enum-chars': 0.14.29
-      '@spare/preset-deco': 0.14.29
-      '@spare/translator': 0.14.29
-      '@texting/bracket': 0.1.13
       '@texting/lange': 0.1.13
 
   '@spare/deco-func@0.15.16':
@@ -6101,8 +5829,6 @@ snapshots:
 
   '@spare/enum-chars@0.13.16': {}
 
-  '@spare/enum-chars@0.14.29': {}
-
   '@spare/enum-chars@0.15.16': {}
 
   '@spare/enum-chars@0.16.1': {}
@@ -6179,10 +5905,6 @@ snapshots:
   '@spare/preset-deco@0.13.16':
     dependencies:
       '@palett/presets': 0.9.19
-
-  '@spare/preset-deco@0.14.29':
-    dependencies:
-      '@palett/presets': 0.10.5
 
   '@spare/preset-deco@0.15.16':
     dependencies:
@@ -6265,8 +5987,6 @@ snapshots:
       '@vect/vector-zipper': 0.8.0
 
   '@spare/translator@0.13.16': {}
-
-  '@spare/translator@0.14.29': {}
 
   '@spare/translator@0.15.16': {}
 
@@ -6569,7 +6289,7 @@ snapshots:
       '@typen/num-strict': 0.2.0
       '@vect/vector-mapper': 0.8.0
 
-  '@types/estree@1.0.6': {}
+  '@types/estree@1.0.8': {}
 
   '@types/node@12.20.55': {}
 
@@ -6977,10 +6697,6 @@ snapshots:
       '@vect/vector-mapper': 0.8.0
 
   '@vect/nested@0.5.23':
-    dependencies:
-      '@typen/enum-data-types': 0.1.19
-
-  '@vect/nested@0.7.20':
     dependencies:
       '@typen/enum-data-types': 0.1.19
 
@@ -8021,28 +7737,35 @@ snapshots:
       gzip-size: 7.0.0
       terser: 5.36.0
 
-  rollup@4.25.0:
+  rollup@4.59.0:
     dependencies:
-      '@types/estree': 1.0.6
+      '@types/estree': 1.0.8
     optionalDependencies:
-      '@rollup/rollup-android-arm-eabi': 4.25.0
-      '@rollup/rollup-android-arm64': 4.25.0
-      '@rollup/rollup-darwin-arm64': 4.25.0
-      '@rollup/rollup-darwin-x64': 4.25.0
-      '@rollup/rollup-freebsd-arm64': 4.25.0
-      '@rollup/rollup-freebsd-x64': 4.25.0
-      '@rollup/rollup-linux-arm-gnueabihf': 4.25.0
-      '@rollup/rollup-linux-arm-musleabihf': 4.25.0
-      '@rollup/rollup-linux-arm64-gnu': 4.25.0
-      '@rollup/rollup-linux-arm64-musl': 4.25.0
-      '@rollup/rollup-linux-powerpc64le-gnu': 4.25.0
-      '@rollup/rollup-linux-riscv64-gnu': 4.25.0
-      '@rollup/rollup-linux-s390x-gnu': 4.25.0
-      '@rollup/rollup-linux-x64-gnu': 4.25.0
-      '@rollup/rollup-linux-x64-musl': 4.25.0
-      '@rollup/rollup-win32-arm64-msvc': 4.25.0
-      '@rollup/rollup-win32-ia32-msvc': 4.25.0
-      '@rollup/rollup-win32-x64-msvc': 4.25.0
+      '@rollup/rollup-android-arm-eabi': 4.59.0
+      '@rollup/rollup-android-arm64': 4.59.0
+      '@rollup/rollup-darwin-arm64': 4.59.0
+      '@rollup/rollup-darwin-x64': 4.59.0
+      '@rollup/rollup-freebsd-arm64': 4.59.0
+      '@rollup/rollup-freebsd-x64': 4.59.0
+      '@rollup/rollup-linux-arm-gnueabihf': 4.59.0
+      '@rollup/rollup-linux-arm-musleabihf': 4.59.0
+      '@rollup/rollup-linux-arm64-gnu': 4.59.0
+      '@rollup/rollup-linux-arm64-musl': 4.59.0
+      '@rollup/rollup-linux-loong64-gnu': 4.59.0
+      '@rollup/rollup-linux-loong64-musl': 4.59.0
+      '@rollup/rollup-linux-ppc64-gnu': 4.59.0
+      '@rollup/rollup-linux-ppc64-musl': 4.59.0
+      '@rollup/rollup-linux-riscv64-gnu': 4.59.0
+      '@rollup/rollup-linux-riscv64-musl': 4.59.0
+      '@rollup/rollup-linux-s390x-gnu': 4.59.0
+      '@rollup/rollup-linux-x64-gnu': 4.59.0
+      '@rollup/rollup-linux-x64-musl': 4.59.0
+      '@rollup/rollup-openbsd-x64': 4.59.0
+      '@rollup/rollup-openharmony-arm64': 4.59.0
+      '@rollup/rollup-win32-arm64-msvc': 4.59.0
+      '@rollup/rollup-win32-ia32-msvc': 4.59.0
+      '@rollup/rollup-win32-x64-gnu': 4.59.0
+      '@rollup/rollup-win32-x64-msvc': 4.59.0
       fsevents: 2.3.3
 
   roulett@0.1.3: {}
